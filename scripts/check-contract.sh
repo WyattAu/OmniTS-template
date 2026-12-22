@@ -3,6 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 fail=0
+shopt -s nullglob
 
 for wf in .github/workflows/*.yml .forgejo/workflows/*.yml; do
   grep -q 'permissions:' "$wf" || { echo "FAIL: $wf missing explicit permissions block"; fail=1; }

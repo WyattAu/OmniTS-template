@@ -20,7 +20,7 @@ contribution rules: [CONTRIBUTING](CONTRIBUTING.md); the estate-wide contract:
 
 ## Layout
 
-```
+```text
 OmniTS-template/
 ├── package.json         bun workspaces + root gates (biome/knip/changesets)
 ├── bun.lock             THE package pin (committed, authoritative)
@@ -56,7 +56,7 @@ in) is the package source of truth.
 
 ## Dependency graph
 
-```
+```text
 @omni/web ────→ @omni/ui ───→ solid-js (peer)
      └────────→ @omni/config (tsconfig presets)
 ```

@@ -1,8 +1,8 @@
 # OmniTS-template
 
 Maximalist TypeScript **monorepo** template: **bun** workspaces + **Astro**
-shell with **SolidJS** islands + **biome** (lint+format) + vitest + Playwright
-+ changesets + knip — full IDE/OS integration (nix flake, dual devcontainers,
+shell with **SolidJS** islands + **biome** (lint+format) + vitest + Playwright +
+changesets + knip — full IDE/OS integration (nix flake, dual devcontainers,
 VS Code). Part of the [WyattAu Omni template family](https://github.com/WyattAu?tab=repositories&q=omni-).
 
 ## Start here (after "Use this template")
@@ -36,7 +36,7 @@ and both devcontainer builds.
 
 ## What is inside
 
-```
+```text
 apps/web            Astro shell: static-first, Solid islands via client:* directives
 packages/ui         Solid component library (@omni/ui, source-exported, vitest-tested)
 packages/config     shared tsconfig presets (@omni/config — one config source)
@@ -62,7 +62,6 @@ version bumps → merging publishes with npm **provenance**. Requires secret
 
 Apache-2.0 — commercial use expressly permitted.
 
-
 ## Performance budgets
 
 Performance is a gate, not a hope. `make bench` measures, writes
@@ -80,7 +79,6 @@ The first run on a fresh clone records the baseline instead of failing, so the
 gate is meaningful from the second run onwards. Override the budget per run
 with `OMNI_BENCH_THRESHOLD_PCT=15 make bench`. Rationale and per-template
 metrics: `docs/adr/0006-performance-budget-gate.md`.
-
 
 ## Determinism
 
